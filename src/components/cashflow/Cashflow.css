@@ -1,0 +1,51 @@
+.cashflow {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.balance {
+    border-left: 6px solid #6366f1;
+}
+
+.income {
+    border-left: 6px solid #22c55e;
+}
+
+.expense {
+    border-left: 6px solid #ef4444;
+}
+
+.savings {
+    border-left: 6px solid #3b82f6;
+}
+
+
+.card h2 {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #111;
+}
+.cashf{
+    margin-top: 40px;
+}
+

@@ -1,0 +1,32 @@
+
+.graph5{
+    display: flex;
+    gap: 40px;
+}
+.dashboard{ 
+    width: 100%;
+    padding: 30px; 
+}
+.th1{
+    display: flex;
+    justify-content: space-between;
+}
+.th2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.info3{
+    width: 25px;;
+}
+.info4{
+    width: 26px;
+}
+.search{ 
+    width: 190px;
+    padding: 6px 24px;
+    border-radius: 18px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+}

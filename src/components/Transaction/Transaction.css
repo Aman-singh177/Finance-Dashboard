@@ -1,0 +1,72 @@
+.transaction1{
+    padding: 20px;
+    margin-left: 50px; 
+}
+.controls{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+ 
+.form{
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.form button{
+    padding: 6px 12px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.list{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+.card{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding: 10px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.green{
+    color: green;
+    font-weight: bold;
+}
+.red{
+    color: red;
+    font-weight: bold;
+}
+
+.role4{
+    border-radius: 16px; 
+    padding: 5px 16px;
+}
+.list{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    height: 800px;
+    overflow-x: auto;
+    gap: 10px;
+}
+.add1{
+    padding: 10px; 
+    border-radius: 20px; 
+}
+.show{
+    padding: 7px 14px;
+    border-radius: 16px; 
+    outline: none;
+    border: 1px solid silver;
+    box-sizing: border-box;
+}
