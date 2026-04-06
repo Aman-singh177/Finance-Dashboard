@@ -1,70 +1,130 @@
-# Getting Started with Create React App
+# Zorvyn Finance Dashboard UI
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+##  Overview
 
-## Available Scripts
+This project is a simple and interactive finance dashboard built using React.
+The goal was to design a clean interface where users can track their financial activity, understand spending patterns, and explore transactions easily.
 
-In the project directory, you can run:
+Instead of focusing on complexity, I focused on clarity, usability, and real-world data representation.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+##  Key Items
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 1. Dashboard Overview
 
-### `npm test`
+* Displays key financial metrics:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+  * Total Balance
+  * Total Income
+  * Total Expense
+  * Savings
+* Line chart showing monthly income, expense, and savings trend
+* Pie chart showing category-wise expense distribution
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 2. Transactions Section
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* Displays all transactions with:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+  * Date
+  * Description
+  * Category
+  * Type (Income/Expense)
+  * Amount
+* Includes:
 
-### `npm run eject`
+  * Search functionality
+  * Filtering by type (income/expense)
+  * Clean card-based layout for readability
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 3. Role-Based UI (Frontend Simulation)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+* Two roles:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+  * **Viewer** → Can only view data
+  * **Admin** → Can add new transactions
+* Role switching implemented using a dropdown for demonstration
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 4. Insights Section
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+* Monthly savings comparison (bar chart)
+* Top 3 spending categories with percentage contribution
+* Helps in quickly understanding where most money is spent
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Strategies I used 
 
-### Analyzing the Bundle Size
+* Used React functional components with hooks
+* Managed global state using Context API
+* Data is stored as a static dataset to simulate real transactions
+* Charts are built using Recharts for simplicity and clarity
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+The main idea was to:
 
-### Making a Progressive Web App
+* Keep components reusable
+* Separate logic (data processing) from UI
+* Make the UI intuitive and easy to understand
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## ⚙️ Setup Instructions
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+1. Clone the repository
 
-### Deployment
+```bash
+git clone https://github.com/Aman-singh177/Finance-Dashboard.git
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+2. Navigate to project folder
 
-### `npm run build` fails to minify
+```bash
+cd zorvyn-finance-dashboard
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Start the app
+
+```bash
+npm start
+```
+
+---
+
+##  Edge Cases Handled
+
+* Handles empty data safely (no crashes if dataset is empty)
+* Default values used to prevent undefined errors
+* Input validation while adding transactions
+* Proper handling of income vs expense calculations
+* Scrollable transaction list for large data
+
+---
+
+##  UI & UX Decisions
+
+* Simple and clean layout to avoid clutter
+* Color coding:
+
+  * Green → Income
+  * Red → Expense
+* Responsive layout using flexbox
+* Scroll support for better usability
+* Rounded cards and spacing for modern feel
+
+## Final Note
+
+This project focuses on showcasing frontend fundamentals like component design, state management, and data visualization.
+
+The goal was not to make it overly complex, but to build something clean, functional, and easy to understand.
