@@ -105,7 +105,7 @@ const Sights = () => {
                     <span>{first?.percent}%</span>
                 </div>
                 <div>
-                    <img src={house}/>
+                    <img src={house} alt="house to live"/>
                 </div>
             </div>
             
@@ -116,7 +116,7 @@ const Sights = () => {
                     <span>{second?.percent}%</span>
                 </div>
                 <div>
-                    <img src={shoping}/> 
+                    <img src={shoping} alt="shoping items"/> 
                 </div>
             </div>
 
@@ -127,7 +127,7 @@ const Sights = () => {
                     <span>{third?.percent}%</span>
                 </div>
                 <div>
-                    <img src={food}/>
+                    <img src={food} alt="food to eat"/>
                 </div>
             </div>
         </div>
