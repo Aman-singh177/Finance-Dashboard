@@ -32,6 +32,7 @@ const Transaction = () => {
       if (sortType === 'oldest') return new Date(a.date) - new Date(b.date);
       if (sortType === 'high') return b.amount - a.amount;
       if (sortType === 'low') return a.amount - b.amount;
+      return 0;
     });
 
   const handleAdd = () => {

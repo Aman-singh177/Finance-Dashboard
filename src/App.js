@@ -1,6 +1,4 @@
-import './App.css';
-import { useContext } from 'react';
-import { AppContext } from './context/AppContext';
+import './App.css'; 
 import Sidebar from './pages/Sidebar';
 import RightSide from './pages/RightSide';
 

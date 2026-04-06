@@ -9,7 +9,7 @@ import Insights from '../assets/Insights.png'
 import darkmode from '../assets/darkmode.png'
 
 const Sidebar = () => {
-    const {active, setActive, showDarkMode, setShowDarkMode} = useContext(AppContext);
+    const {setActive, showDarkMode, setShowDarkMode} = useContext(AppContext);
 
     const changeMode = () => {
         setShowDarkMode(!showDarkMode);
@@ -42,7 +42,7 @@ const Sidebar = () => {
             <img src={Insights} alt='Insights' className='img1'/>
             <p className='p1'>Insights</p>
         </div> 
-        <img src={darkmode} className='mode' onClick={changeMode}/> 
+        <img src={darkmode} className='mode' alt='' onClick={changeMode}/> 
         <div className='l1'>
             <img src={photo} alt='dashboard' className='img5'/>
             <div className='l2'>

@@ -5,7 +5,7 @@ import Dashboard from '../components/Dashboard/Dashboard';
 import Sights from '../components/Insights/Sights';
 
 const RightSide = () => {
-    const {active, setActive} = useContext(AppContext);
+    const {active} = useContext(AppContext);
 
   return (
     <div>
